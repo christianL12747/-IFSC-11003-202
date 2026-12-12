@@ -18,11 +18,9 @@ body {
   margin: 0;
   min-height: 100vh;
   color: var(--white);
+  background: var(--dark);
   font-family: Arial, sans-serif;
   line-height: 1.6;
-  background:
-    linear-gradient(rgba(10, 8, 7, 0.84), rgba(10, 8, 7, 0.84)),
-    url("../img/my background.jpg") center / cover fixed;
 }
 
 img {
@@ -46,61 +44,6 @@ a {
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
-
-/* Heroes */
-.hero,
-.page-hero {
-  position: relative;
-  background: rgba(10, 8, 7, 0.35);
-}
-
-.hero {
-  min-height: 680px;
-  display: flex;
-  align-items: center;
-}
-
-.hero-content {
-  padding: 70px 0;
-}
-
-.hero h1,
-.page-hero h1 {
-  margin: 10px 0 20px;
-  line-height: 0.95;
-  text-transform: uppercase;
-}
-
-.hero h1 {
-  max-width: 760px;
-  font-size: clamp(3rem, 8vw, 7rem);
-}
-
-.hero h1 span,
-.page-hero h1 span {
-  color: var(--orange);
-}
-
-.hero-lede,
-.page-hero p {
-  max-width: 620px;
-  color: var(--gray);
-}
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 25px;
-}
-
-.hero-caption {
-  margin-top: 30px;
-  color: var(--gray);
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-}
-
 .page-hero {
   min-height: 350px;
   display: flex;
