@@ -1,39 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mars Rovers</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mars Rovers</title>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <header>
-        <h1>Meet the Mars Rovers</h1>
-        <p>Learn about Sojourner, Spirit, Opportunity, Curiosity, and Perseverance.</p>
-    </header>
-    <main>
-        <section class="page-hero page-width">
-            <p class="eyebrow">ROBOTIC FIELD SCIENTISTS</p>
-            <h1>Meet the <span>rovers.</span></h1>
-            <p>From a small technology demonstrator to car-sized mobile laboratories, each rover expanded what we know about Mars.</p>
-        </section>
-        <section class="section page-width rover-profile" id="sojourner">
-  <div class="profile-image"><img src="https://images-assets.nasa.gov/image/PIA01555/PIA01555~orig.jpg" alt="Sojourner rover deployed on the surface of Mars during the Pathfinder mission" loading="lazy"></div>
-  <div class="profile-copy"><p class="eyebrow">1997 • MARS PATHFINDER</p><h2>Sojourner</h2><p>Sojourner was the first successful wheeled rover to operate on another planet. About the size of a microwave oven, it tested ways to move across Martian terrain and examine nearby rocks.</p><ul class="detail-list"><li><b>Mission:</b> Mars Pathfinder</li><li><b>Landing:</b> July 4, 1997</li><li><b>Key contribution:</b> Demonstrated mobile surface exploration and analyzed rocks.</li><li><b>Design:</b> Small six-wheeled rover with cameras and an instrument for studying rock composition.</li></ul></div>
-</section>
-<section class="section section-dark"><div class="page-width rover-profile reverse" id="spirit">
-  <div class="profile-image"><img src="https://images-assets.nasa.gov/image/PIA05044/PIA05044~orig.jpg" alt="Spirit rover on the Martian surface" loading="lazy"></div>
-  <div class="profile-copy"><p class="eyebrow">2004 • MARS EXPLORATION ROVER</p><h2>Spirit</h2><p>Spirit landed in Gusev Crater to investigate rocks and soil for evidence of past water. Its observations helped show that water had altered rocks in the region.</p><ul class="detail-list"><li><b>Launch:</b> June 10, 2003</li><li><b>Landing:</b> January 4, 2004</li><li><b>Key contribution:</b> Found evidence of past water-related processes.</li><li><b>Design:</b> Solar-powered, six-wheeled rover with panoramic cameras and a robotic arm.</li></ul></div>
-</div></section>
-<section class="section page-width rover-profile" id="opportunity">
-  <div class="profile-image"><img src="https://images-assets.nasa.gov/image/PIA04413/PIA04413~orig.jpg" alt="Opportunity rover examining rocks on Mars" loading="lazy"></div>
-  <div class="profile-copy"><p class="eyebrow">2004 • MARS EXPLORATION ROVER</p><h2>Opportunity</h2><p>Opportunity explored Meridiani Planum. It found rock features and minerals that provided strong evidence that liquid water once affected the Martian environment.</p><ul class="detail-list"><li><b>Launch:</b> July 7, 2003</li><li><b>Landing:</b> January 25, 2004</li><li><b>Key contribution:</b> Studied ancient water activity and sedimentary rocks.</li><li><b>Design:</b> Solar-powered rover equipped with cameras, a robotic arm, and geological tools.</li></ul></div>
-</section>
-<section class="section section-dark"><div class="page-width rover-profile reverse" id="curiosity">
-  <div class="profile-image"><img src="https://mars.nasa.gov/system/resources/detail_files/7809_PIA22205-320.jpg" alt="Curiosity rover among rocks on the slopes of Mount Sharp" loading="lazy"></div>
-  <div class="profile-copy"><p class="eyebrow">2012 • MARS SCIENCE LABORATORY</p><h2>Curiosity</h2><p>Curiosity landed in Gale Crater and began studying layers of rock at the base of Mount Sharp. It found evidence that ancient environments in the crater included freshwater lakes and chemical ingredients important for life.</p><ul class="detail-list"><li><b>Launch:</b> November 26, 2011</li><li><b>Landing:</b> August 6, 2012</li><li><b>Key contribution:</b> Evidence of ancient habitable lake environments.</li><li><b>Design:</b> Nuclear-powered rover with a laser, drill, cameras, and onboard laboratory instruments.</li></ul></div>
-</div></section>
-<section class="section page-width rover-profile" id="perseverance">
-  <div class="profile-image"><img src="https://mars.nasa.gov/system/resources/detail_files/25626_PIA24428-320.jpg" alt="Perseverance rover exploring Jezero Crater on Mars" loading="lazy"></div>
-  <div class="profile-copy"><p class="eyebrow">2021 • MARS 2020</p><h2>Perseverance</h2><p>Perseverance explores Jezero Crater, where an ancient river delta once flowed into a lake. It studies geology and climate, searches for signs of ancient microbial life, and collects rock cores for possible future return to Earth.</p><ul class="detail-list"><li><b>Launch:</b> July 30, 2020</li><li><b>Landing:</b> February 18, 2021</li><li><b>Key contribution:</b> Collects and seals samples and investigates an ancient delta environment.</li><li><b>Design:</b> Nuclear-powered rover with advanced cameras, a drill, sample tubes, and the MOXIE technology demonstration.</li></ul></div>
-</section>
+  <main>
+    <section class="page-hero page-width">
+      <p class="eyebrow">ROBOTIC FIELD SCIENTISTS</p>
+      <h1>Meet the <span>rovers.</span></h1>
+      <p>From a small technology demonstrator to car-sized mobile laboratories, each rover expanded what we know about Mars.</p>
+    </section>
+
+    <article class="section page-width rover-profile" id="sojourner">
+      <div class="profile-image">
+        <img src="https://images-assets.nasa.gov/image/PIA01555/PIA01555~orig.jpg" alt="Sojourner rover on Mars" loading="lazy">
+      </div>
+      <div class="profile-copy">
+        <p class="eyebrow">1997 • MARS PATHFINDER</p>
+        <h2>Sojourner</h2>
+        <p>Sojourner was the first successful wheeled rover to operate on another planet. About the size of a microwave oven, it tested ways to move across Martian terrain and examine nearby rocks.</p>
+        <ul class="detail-list">
+          <li><b>Mission:</b> Mars Pathfinder</li>
+          <li><b>Landing:</b> July 4, 1997</li>
+          <li><b>Key contribution:</b> Demonstrated mobile surface exploration and analyzed rocks.</li>
+          <li><b>Design:</b> Small six-wheeled rover with cameras and a rock composition instrument.</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="section section-dark">
+      <article class="page-width rover-profile reverse" id="spirit">
+        <div class="profile-image">
+          <img src="https://images-assets.nasa.gov/image/PIA05044/PIA05044~orig.jpg" alt="Spirit rover on Mars" loading="lazy">
+        </div>
+        <div class="profile-copy">
+          <p class="eyebrow">2004 • MARS EXPLORATION ROVER</p>
+          <h2>Spirit</h2>
+          <p>Spirit landed in Gusev Crater to investigate rocks and soil for evidence of past water. Its observations helped show that water had altered rocks in the region.</p>
+          <ul class="detail-list">
+            <li><b>Launch:</b> June 10, 2003</li>
+            <li><b>Landing:</b> January 4, 2004</li>
+            <li><b>Key contribution:</b> Found evidence of past water-related processes.</li>
+            <li><b>Design:</b> Solar-powered, six-wheeled rover with cameras and a robotic arm.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <article class="section page-width rover-profile" id="opportunity">
+      <div class="profile-image">
+        <img src="https://images-assets.nasa.gov/image/PIA04413/PIA04413~orig.jpg" alt="Opportunity rover examining Mars" loading="lazy">
+      </div>
+      <div class="profile-copy">
+        <p class="eyebrow">2004 • MARS EXPLORATION ROVER</p>
+        <h2>Opportunity</h2>
+        <p>Opportunity explored Meridiani Planum and found rocks and minerals that showed liquid water once affected the Martian environment.</p>
+        <ul class="detail-list">
+          <li><b>Launch:</b> July 7, 2003</li>
+          <li><b>Landing:</b> January 25, 2004</li>
+          <li><b>Key contribution:</b> Studied ancient water activity and sedimentary rocks.</li>
+          <li><b>Design:</b> Solar-powered rover with cameras, a robotic arm, and geological tools.</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="section section-dark">
+      <article class="page-width rover-profile reverse" id="curiosity">
+        <div class="profile-image">
+          <img src="https://mars.nasa.gov/system/resources/detail_files/7809_PIA22205-320.jpg" alt="Curiosity rover on Mount Sharp" loading="lazy">
+        </div>
+        <div class="profile-copy">
+          <p class="eyebrow">2012 • MARS SCIENCE LABORATORY</p>
+          <h2>Curiosity</h2>
+          <p>Curiosity landed in Gale Crater and studied rock layers at Mount Sharp. It found evidence of ancient freshwater lakes and chemical ingredients important for life.</p>
+          <ul class="detail-list">
+            <li><b>Launch:</b> November 26, 2011</li>
+            <li><b>Landing:</b> August 6, 2012</li>
+            <li><b>Key contribution:</b> Found evidence of ancient habitable lake environments.</li>
+            <li><b>Design:</b> Nuclear-powered rover with a laser, drill, cameras, and laboratory instruments.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <article class="section page-width rover-profile" id="perseverance">
+      <div class="profile-image">
+        <img src="https://mars.nasa.gov/system/resources/detail_files/25626_PIA24428-320.jpg" alt="Perseverance rover in Jezero Crater" loading="lazy">
+      </div>
+      <div class="profile-copy">
+        <p class="eyebrow">2021 • MARS 2020</p>
+        <h2>Perseverance</h2>
+        <p>Perseverance explores Jezero Crater, where an ancient river delta once entered a lake. It studies geology and climate, searches for signs of ancient life, and collects rock samples.</p>
+        <ul class="detail-list">
+          <li><b>Launch:</b> July 30, 2020</li>
+          <li><b>Landing:</b> February 18, 2021</li>
+          <li><b>Key contribution:</b> Collects and seals samples and studies an ancient delta.</li>
+          <li><b>Design:</b> Nuclear-powered rover with cameras, a drill, sample tubes, and MOXIE.</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+</body>
 </html>
