@@ -40,6 +40,25 @@ a {
   margin-inline: auto;
 }
 
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding-block: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.site-nav a {
+  color: var(--white);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--orange);
+}
+
 .eyebrow {
   color: var(--orange);
   font-size: 0.8rem;
