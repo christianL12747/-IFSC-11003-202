@@ -14,7 +14,12 @@ const faqButtons = document.querySelectorAll(".faq-question");
 
 faqButtons.forEach(function (button) {
   button.addEventListener("click", function () {
-    const answer = button.parentElement.nextElementSibling;
+    const answerId = button.getAttribute("aria-controls");
+    const answer = answerId
+      ? document.getElementById(answerId)
+      : button.closest(".faq-item").querySelector(".faq-answer");
+    if (!answer) return;
+
     const answerIsOpen = button.getAttribute("aria-expanded") === "true";
 
     button.setAttribute("aria-expanded", !answerIsOpen);
