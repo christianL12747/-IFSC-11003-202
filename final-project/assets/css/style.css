@@ -40,6 +40,18 @@ a {
   margin-inline: auto;
 }
 
+.site-footer {
+  margin-top: 48px;
+  padding-block: 16px 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
+
 .site-nav {
   display: flex;
   align-items: center;
