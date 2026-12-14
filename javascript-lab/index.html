@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Cycle Lab</title>
+    <style>
+        body {
+            max-width: 42rem;
+            margin: 3rem auto;
+            padding: 0 1rem;
+            color: #172033;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .color-display {
+            display: grid;
+            min-height: 12rem;
+            place-items: center;
+            margin: 1.5rem 0;
+            border: 2px solid #172033;
+            border-radius: 0.75rem;
+            background-color: #e8eef8;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 0.75rem 1rem;
+            border: 0;
+            border-radius: 0.4rem;
+            background-color: #173b68;
+            color: white;
+            cursor: pointer;
+            font: inherit;
+        }
+
+        button:focus-visible,
+        a:focus-visible {
+            outline: 3px solid #d15c00;
+            outline-offset: 3px;
+        }
+    </style>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>JavaScript Cycle Lab</h1>
+        <p>Click the button to cycle through the colors. This exercise uses an array, a click event, and the remainder operator to loop back to the first color.</p>
+        <div class="color-display" id="color-display" aria-live="polite">
+            <span id="color-name">Blue</span>
+        </div>
+        <button id="next-color" type="button">Next color</button>
+        <p><a href="../index.html">Back to home</a></p>
+    </main>
+</body>
+</html>
